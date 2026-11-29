@@ -1,0 +1,14 @@
+C:\CProjetos\Tamagotchi\bin\Debug\net10.0\Tamagotchi.exe
+C:\CProjetos\Tamagotchi\bin\Debug\net10.0\Tamagotchi.deps.json
+C:\CProjetos\Tamagotchi\bin\Debug\net10.0\Tamagotchi.runtimeconfig.json
+C:\CProjetos\Tamagotchi\bin\Debug\net10.0\Tamagotchi.dll
+C:\CProjetos\Tamagotchi\bin\Debug\net10.0\Tamagotchi.pdb
+C:\CProjetos\Tamagotchi\obj\Debug\net10.0\Tamagotchi.GeneratedMSBuildEditorConfig.editorconfig
+C:\CProjetos\Tamagotchi\obj\Debug\net10.0\Tamagotchi.AssemblyInfoInputs.cache
+C:\CProjetos\Tamagotchi\obj\Debug\net10.0\Tamagotchi.AssemblyInfo.cs
+C:\CProjetos\Tamagotchi\obj\Debug\net10.0\Tamagotchi.csproj.CoreCompileInputs.cache
+C:\CProjetos\Tamagotchi\obj\Debug\net10.0\Tamagotchi.dll
+C:\CProjetos\Tamagotchi\obj\Debug\net10.0\refint\Tamagotchi.dll
+C:\CProjetos\Tamagotchi\obj\Debug\net10.0\Tamagotchi.pdb
+C:\CProjetos\Tamagotchi\obj\Debug\net10.0\Tamagotchi.genruntimeconfig.cache
+C:\CProjetos\Tamagotchi\obj\Debug\net10.0\ref\Tamagotchi.dll
